@@ -1,0 +1,31 @@
+CÓMO USAR EL EQUIPO DE AGENTES
+==============================
+
+QUIÉN ES QUIÉN
+  Cerebro      Opus    Piensa y reparte    .claude/skills/orquestar/SKILL.md
+  Explore      Haiku   Lee el proyecto     .claude/agents/Explore.md
+  programador  Sonnet  Escribe el código   .claude/agents/programador.md
+  vigilante    Sonnet  Revisa los cambios  .claude/agents/vigilante.md
+
+PASO A PASO
+  1. Abre Claude Code dentro de la carpeta del proyecto.
+  2. Escribe /orquestar y lo que quieres. Ejemplo:
+       /orquestar haz que en tareas.html pueda agregar y borrar tareas
+  3. Espera: Explore lee, el programador escribe y el vigilante revisa.
+  4. Lee el resumen final y prueba la página en el navegador.
+
+USAR UN SOLO AGENTE
+  "Usa Explore para decirme qué hace index.css"
+  "Usa el vigilante para revisar mis cambios"
+
+CUÁNDO NO USARLO
+  Para cambios pequeños (un color, un texto) pídelo directo.
+  Llamar a tres agentes para eso gasta más.
+
+CAMBIAR EL MODELO
+  Abre el archivo del agente y cambia la línea "model:".
+  Valores: haiku, sonnet, opus.
+
+SI NO APARECE
+  Agentes: cierra y vuelve a abrir Claude Code.
+  Skill:   escribe /reload-skills
